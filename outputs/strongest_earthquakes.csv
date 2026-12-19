@@ -1,0 +1,11 @@
+year,country,location,earthquake_magnitude,max_water_height_m,total_deaths,total_damage_usd_m
+1960,Chile,Southern Chile,9.5,25.0,2226.0,1000.0
+1964,Usa,"Prince William Sound, Ak",9.2,51.8,139.0,400.0
+2004,Indonesia,Off W. Coast Of Sumatra,9.1,50.9,227899.0,10000.0
+2011,Japan,Honshu Island,9.1,39.26,18428.0,220136.6
+1952,Russia,Kamchatka,9.0,23.0,10000.0,1.0
+1906,Ecuador,Off Coast,8.8,5.0,1000.0,
+2010,Chile,Central Chile,8.8,29.0,558.0,30000.0
+1965,Usa,"Rat Islands, Aleutian Islands, Ak",8.7,10.7,,0.01
+1938,Indonesia,Banda Sea,8.6,1.0,,
+1946,Usa,"Unimak Island, Ak",8.6,42.0,168.0,26.271

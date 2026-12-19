@@ -1,0 +1,11 @@
+year,country,location,earthquake_magnitude,max_water_height_m,total_deaths,total_damage_usd_m
+2010,Haiti,Haiti & Dominican Republic,7.0,3.21,316000.0,8000.0
+2004,Indonesia,Off W. Coast Of Sumatra,9.1,50.9,227899.0,10000.0
+1923,Japan,Sagami Bay,7.9,13.0,142807.0,600.0
+1908,Italy,"Messina Strait, Ionian Sea",7.0,13.0,80000.0,116.0
+1970,Peru,N. Peru,7.9,0.46,66794.0,530.0
+2023,Turkey,Gulf Of Iskenderun,7.8,0.25,56697.0,87500.0
+1990,Iran,Caspian Sea,7.3,2.0,40000.0,7200.0
+1939,Turkey,South Black Sea,7.8,0.53,32700.0,20.0
+1976,Guatemala,Guatemala,7.5,0.12,23000.0,2147.0
+2011,Japan,Honshu Island,9.1,39.26,18428.0,220136.6

@@ -1,0 +1,19 @@
+{
+  "raw_events": 1443,
+  "confirmed_events": 938,
+  "year_min": 1900,
+  "year_max": 2023,
+  "countries": 77,
+  "earthquake_caused_share_pct": 79.0,
+  "median_magnitude": 7.2,
+  "max_magnitude": 9.5,
+  "median_max_height_m": 0.56,
+  "events_with_deaths_recorded": 319,
+  "total_deaths_recorded": 1137598,
+  "top5_death_share_pct": 73.3,
+  "median_height_mag8plus_m": 5.0,
+  "median_height_mag_under7_m": 0.2,
+  "missing_magnitude_pct": 15.4,
+  "missing_height_pct": 13.9,
+  "missing_deaths_pct": 66.0
+}

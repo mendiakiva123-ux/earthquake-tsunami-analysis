@@ -1,0 +1,5 @@
+outcome,n_events,spearman_rho,p_value
+Maximum water height (m),692,0.367,1.9987897166533983e-23
+Total deaths (earthquake + tsunami),282,0.286,1.0364737633539187e-06
+Total damage (USD millions),122,-0.02,0.8258878222150648
+Houses destroyed,139,0.232,0.005938864881815219
